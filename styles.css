@@ -61,7 +61,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-o
 .btn-block { display: block; }
 
 /* Banner and header */
-.banner { background: var(--yellow); color: var(--ink); text-align: center; padding: 11px 24px; font-weight: 700; font-size: 15px; }
+.banner { background: var(--ink); color: var(--yellow); text-align: center; padding: 11px 24px; font-weight: 700; font-size: 15px; }
 .site-header { border-bottom: 1px solid var(--line); }
 .header-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px; }
 .brand { font-family: var(--display); font-weight: 800; font-size: 22px; letter-spacing: 0.02em; color: var(--ink); text-decoration: none; }
@@ -190,3 +190,21 @@ img.photo-hero { min-width: 0; min-height: 0; height: auto; align-self: center; 
   .offer-price { font-size: 64px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Black Friday offer (remove after the sale) */
+.offer-bf { background: var(--ink); }
+.offer-bf .tag-label, .offer-bf .offer-price { color: var(--yellow); }
+.offer-was { font-family: var(--display); font-weight: 700; font-size: 26px; color: #CDBBD6; text-decoration: line-through; }
+
+
+/* Scrolling banner */
+.banner-marquee { padding: 0; overflow: hidden; background: var(--ink); }
+.marquee { display: block; padding: 11px 0; color: var(--yellow); text-decoration: none; }
+.marquee:hover { color: var(--yellow); }
+.marquee-track { display: flex; width: max-content; animation: marquee 30s linear infinite; }
+.marquee-group { display: flex; flex-shrink: 0; min-width: 100vw; justify-content: space-around; }
+.marquee-group span { white-space: nowrap; padding: 0 20px; }
+.marquee-group span::after { content: "✦"; margin-left: 40px; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
