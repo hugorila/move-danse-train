@@ -5,245 +5,328 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MOVE DANSE TRAIN | Dance &amp; fitness classes in Montreal</title>
 <meta name="description" content="Zumba, Ballet Fitness, Jazz Funk, Mobility/Stretch and Dance Technique in Griffintown and Saint-Laurent. 50-minute classes for all levels. New students: 3 classes for $33.">
-<link rel="alternate" hreflang="fr" href="fr.html">
+<meta name="theme-color" content="#DCE026">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Come as you are. Leave dancing.">
+<meta property="og:description" content="Dance and fitness classes with Manoella Cavalcanti in Montreal. New students: 3 classes for $33.">
+<meta property="og:image" content="https://classes.manoellacavalcanti.com/images/hero.jpg">
+<link rel="canonical" href="https://classes.manoellacavalcanti.com/">
+<link rel="alternate" hreflang="en" href="https://classes.manoellacavalcanti.com/">
+<link rel="alternate" hreflang="fr" href="https://classes.manoellacavalcanti.com/fr.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@800;900&amp;family=Red+Hat+Text:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<script src="slides.js" defer></script>
+<script src="site.js" defer></script>
 </head>
 <body>
 
-<header class="site-header">
-  <div class="wrap header-row">
-    <a class="brand" href="#top">Classes with Manoella Cavalcanti</a>
-    <nav class="nav" aria-label="Main">
-      <a href="#book">Schedule</a>
+<header class="top">
+  <div class="wrap top-row">
+    <nav class="links" aria-label="Main">
       <a href="#classes">Classes</a>
+      <a href="#book">Schedule</a>
       <a href="#prices">Prices</a>
-      <a href="#contact">Contact</a>
-      <span class="lang"><strong>EN</strong> / <a href="fr.html" lang="fr">FR</a></span>
-      <a class="btn btn-griff btn-small" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Book a class</a>
     </nav>
+    <details class="menu">
+      <summary>Menu</summary>
+      <nav aria-label="Menu">
+        <a href="#classes">Classes</a>
+        <a href="#book">Schedule</a>
+        <a href="#prices">Prices</a>
+        <a href="#about">About</a>
+      </nav>
+    </details>
+    <a class="logo" href="#top" aria-label="MOVE DANSE TRAIN, back to top"><span>MOVE</span><span>DANSE</span><span>TRAIN</span></a>
+    <div class="top-end">
+      <a class="only-wide" href="#about">About</a>
+      <a href="fr.html" lang="fr" hreflang="fr" aria-label="Français">FR</a>
+      <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Book a class</a>
+    </div>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- New Year 2027 hero: ends January 10, then put the regular hero back -->
-  <section class="ny-hero">
-    <div class="ny-hero-row">
-      <!-- Hero photos: they change on their own, or with the arrows. Timing is in slides.js. -->
-      <div class="hero-slides ny-hero-photo">
-        <img class="slide is-on" src="images/hero.jpg" alt="Manoella posing in a dance studio, with the MOVE DANSE TRAIN, Ballet Fitness and Zumba logos" width="1200" height="800">
-        <img class="slide" src="images/hero-class.jpg" alt="Manoella smiling as she leads a class, one arm raised, with students reflected in the mirror" width="1200" height="800">
-        <img class="slide" src="images/hero-red-coat.jpg" alt="Manoella in a red coat, leaning back on one hand with an arm in the air" width="1200" height="800">
-        <img class="slide" src="images/hero-mobility.jpg" alt="Manoella in a deep hip stretch on the studio floor" width="1200" height="800">
-        <img class="slide" src="images/hero-stretch-class.jpg" alt="Manoella and students stretching to the side, seen in the studio mirror" width="1200" height="800">
-        <img class="slide" src="images/hero-mat-stretch.jpg" alt="Manoella in a kneeling side stretch on a mat" width="1200" height="800">
-        <img class="slide" src="images/hero-dance-class.jpg" alt="Manoella and a student dancing in front of the studio mirror" width="1200" height="800">
-        <img class="slide" src="images/hero-floor-pose.jpg" alt="Manoella arched back close to the floor, looking at the camera upside down" width="1200" height="800">
-        <button class="slides-arrow slides-prev" type="button" aria-label="Previous photo" title="Previous photo"></button>
-        <button class="slides-arrow slides-next" type="button" aria-label="Next photo" title="Next photo"></button>
-        <input class="slides-pause" type="checkbox" aria-label="Pause the photos" title="Pause the photos">
+  <!-- Hero: one photo and its mirror image -->
+  <section class="hero">
+    <h1><span>Come as you are.</span><span>Leave dancing.</span></h1>
+    <div class="stage">
+      <div class="pitch">
+        <p>50-minute dance and fitness classes with Manoella Cavalcanti, in Griffintown and Saint-Laurent. All levels welcome.</p>
+        <div class="pair">
+          <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Book a class</a>
+          <a class="btn btn-line" href="#intro">Try 3 for $33</a>
+        </div>
       </div>
-      <div class="ny-hero-text">
-        <h1>New year, new&nbsp;moves</h1>
-        <p class="lead"><b>Try something new in 2027</b></p>
-        <p class="lead ny-hero-where"> 8 classes in Griffintown or Saint-Laurent, all levels welcome.</p>
-        <div>
-          <p class="ny-price"><span class="sr-only">New Year price: </span>$123.75</p>
-          <p><strong>8 classes</strong>, <s><span class="sr-only">Regular price: </span>$165</s><br><strong>$15.47 per class</strong> instead of $20.62</p>
-        </div>
-        <div class="btn-row">
-          <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Get my 8 classes</a>
-          <a class="btn btn-line" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Book a class</a>
-        </div>
-        <p class="ny-hero-note">Offer valid until January 10. In January, you can also <a href="#friend">bring a friend for free</a>.</p>
+      <div class="mirror">
+        <img src="images/pose-red-coat.webp" alt="Manoella in a red coat, leaning back on one hand with an arm in the air, facing her own reflection" width="764" height="756" fetchpriority="high">
+        <img src="images/pose-red-coat.webp" alt="" width="764" height="756">
       </div>
     </div>
   </section>
 
-  <!-- Bring a friend offer: ends January 31, then delete this section -->
-  <section id="friend" class="section section-friend">
-    <div class="wrap about">
-      <div class="about-text">
-        <h2>Bring a friend for free</h2>
-        <p class="lead">A first class is easier with someone you know. All January, bring any friend who’s new to my classes, and each invited friend gets a free class.</p>
-      </div>
-      <div class="path">
-        <ol class="steps">
-          <li>Your friend <a href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">creates a free account</a>.</li>
-          <li>Before the class, they email me their name, your name and the class you’re coming to.</li>
-          <li>I book their free spot for them.</li>
-        </ol>
-        <a class="btn btn-griff" href="mailto:contact@manoellacavalcanti.com?subject=Free%20January%20class%20with%20a%20friend&amp;body=Hi%20Manoella%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20come%20to%20a%20free%20class%20with%20a%20friend%20in%20January.%0D%0A%0D%0AMy%20name%3A%0D%0AEmail%20I%20used%20for%20my%20account%3A%0D%0AFriend%20who%20invited%20me%3A%0D%0AClass%20and%20date%3A%0D%0A%0D%0AI%E2%80%99ve%20already%20created%20my%20account%20on%20the%20booking%20page.%0D%0A">Email me to join</a>
-        <p class="small">Your friend sends this email to contact@manoellacavalcanti.com.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="prices" class="section section-wash">
-      <div class="wrap stack">
-        <div>
-          <h2>Prices &amp; class packs</h2>
-        <p class="lead">Buy a single class or save with a class pack. Until January 10, the 8 class pack is 25% off.</p>
-        </div>
-        <div class="price-board">
-          <div class="price-list">
-            <div class="price-row price-row-intro">
-              <div class="price-row-name">Intro offer: 3 classes <span class="price-row-tag">New students</span><small>$11 per class · valid 1 month · once per person</small></div>
-              <span class="price-row-fill" aria-hidden="true"></span>
-              <div class="price-row-amount">$33</div>
-            </div>
-            <div class="price-row">
-              <div class="price-row-name">Drop-in: 1 class<small>Valid 1 month</small></div>
-              <span class="price-row-fill" aria-hidden="true"></span>
-              <div class="price-row-amount">$25</div>
-            </div>
-            <div class="price-row">
-              <div class="price-row-name">4 classes<small>$23 per class · valid 1 month</small></div>
-              <span class="price-row-fill" aria-hidden="true"></span>
-              <div class="price-row-amount">$92</div>
-            </div>
-            <div class="price-row price-row-pick">
-              <div class="price-row-name">8 classes <span class="price-row-tag-ny">New Year pick</span><small>$15.47 per class · valid 3 months</small></div>
-              <span class="price-row-fill" aria-hidden="true"></span>
-              <div class="price-row-amount"><s><span class="sr-only">Regular price: </span>$165</s> <span class="sr-only">New Year price: </span>$123.75</div>
-            </div>
-            <div class="price-row">
-              <div class="price-row-name">12 classes <small>$18.25 per class · valid 3 months</small></div>
-              <span class="price-row-fill" aria-hidden="true"></span>
-              <div class="price-row-amount">$219</div>
-            </div>
-          </div>
-          <div class="price-info">
-            <h3>Good to know</h3>
-            <ul>
-              <li>Use your class pack for any 50-minute class, at either studio.</li>
-              <li>Workshops and private classes aren’t included.</li>
-              <li>Class packs are for the buyer only.</li>
-              <li>When you book, sign in with the account you used to buy your pack. It’s applied automatically.</li>
-            </ul>
-            <a class="btn btn-griff btn-block" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Buy a class pack</a>
-            <p class="price-info-note">Opens our booking page in a new tab. Class pack not showing? Email me and I’ll book you in.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  <section id="book" class="section book on-dark">
-    <div class="wrap book-grid">
-      <div class="book-side">
-        <div>
-          <span class="tag-label">Live schedule</span>
-          <h2>Book your class</h2>
-        </div>
-        <ol class="book-steps-v">
-          <li><strong>Browse the schedule</strong> below to find your class.</li>
-          <li><strong>Tap Book now</strong> to sign in or create your free account.</li>
-          <li><strong>Use your class pack</strong> or pay by card.</li>
-        </ol>
-        <a class="btn btn-light book-cta" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Book now</a>
-        <div class="glance" id="schedule">
-          <h3>Week at a glance</h3>
-          <div class="glance-day">
-            <div class="glance-head">Tuesday<span class="pill pill-griff">Griffintown</span></div>
-            <ul><li><span>6:00 pm</span>Mobility/Stretch</li><li><span>7:00 pm</span>Ballet Fitness</li><li><span>8:00 pm</span>Dance Technique</li></ul>
-          </div>
-          <div class="glance-day">
-            <div class="glance-head">Wednesday<span class="pill pill-griff">Griffintown</span></div>
-            <ul><li><span>6:00 pm</span>Zumba</li><li><span>7:00 pm</span>Mobility/Stretch</li><li><span>8:00 pm</span>Jazz Funk</li></ul>
-          </div>
-          <div class="glance-day">
-            <div class="glance-head">Friday<span class="pill pill-stl">Saint-Laurent</span></div>
-            <ul><li><span>12:00 pm</span>Mobility/Stretch</li><li><span>7:15 pm</span>Zumba</li></ul>
-          </div>
-          <div class="glance-day">
-            <div class="glance-head">Sunday<span class="pill pill-griff">Griffintown</span></div>
-            <ul><li><span>11:00 am</span>Zumba</li><li><span>12:00 pm</span>Mobility/Stretch</li><li><span>1:00 pm</span>Ballet Fitness</li></ul>
-          </div>
-        </div>
-        <p class="book-help">Class pack not showing, or need a hand? Email <a href="mailto:contact@manoellacavalcanti.com">contact@manoellacavalcanti.com</a> and I’ll book you in.</p>
-      </div>
-      <div class="book-widget">
-        <iframe src="https://app.ubindi.com/Manoella.Cavalcanti/embed" name="UbindiFrame" title="Class schedule and booking" allowfullscreen></iframe>
-      </div>
-    </div>
-  </section>
-
-  <section id="classes" class="section">
-    <div class="wrap stack">
-      <h2>Find your class</h2>
-      <div class="classes">
-        <div class="class"><img class="photo photo-card" src="images/zumba-cover.jpg" alt="Zumba class" width="800" height="600"><h3>Zumba</h3><p>Zumba is a fun, energetic dance workout that combines Latin and international music with easy-to-follow choreography. It’s designed for everyone: no dance experience is needed, and you can go at your own pace. Each class is a full-body cardio session that improves endurance, coordination, and mood, while feeling more like a party than a workout.</p></div>
-        <div class="class"><img class="photo photo-card" src="images/ballet-fitness-cover.jpg" alt="Ballet Fitness class" width="800" height="600"><h3>Ballet Fitness</h3><p>Ballet Fitness is an intense, full-body circuit that blends aerobic and anaerobic exercise to boost your metabolism, build lean muscle, and sculpt and tone your whole body. Intensity and elegance go hand in hand.
-          Inspired by classical ballet, this method combines resistance, rhythm, and continuous movement to create a high-calorie-burning workout while strengthening your muscles and improving your posture. Every class is designed to shape and refine each detail of your physique. It’s accessible, efficient, and transformative.</p></div>
-        <div class="class"><img class="photo photo-card" src="images/mobility-cover.jpg" alt="Mobility/Stretch class" width="800" height="600"><h3>Mobility/Stretch</h3><p>A movement class focused on flexibility, mobility, active range of motion and body awareness. You’ll work through a combination of gentle and active exercises designed to help you move more freely, improve flexibility and build strength and control throughout your range of motion. Suitable for all levels.</p></div>
-        <div class="class"><img class="photo photo-card" src="images/jazz-funk-cover.JPG" alt="Jazz Funk class" width="800" height="600"><h3>Jazz Funk</h3><p>Jazz Funk is a high-energy dance class that mixes the technique of jazz with the groove and attitude of hip-hop and funk. It’s bold, playful, and powerful, and it’s one of the most fun ways to move your body.
-          Each class starts with a warm-up, followed by jazz and hip hop fundamentals like isolations, grooves, and sharp, strong movement. Then we learn a choreography to current and classic tracks, so you leave with a new routine and a big smile.</p></div>
-        <div class="class"><img class="photo photo-card" src="images/dance-technique-cover.jpg" alt="Dance Technique class" width="800" height="600"><h3>Dance Technique</h3><p>Have you always wanted to dance, or are you ready to come back to it? This program was created for adults who want to build real technique in a welcoming, supportive environment. Each class blends four styles into one complete experience. Jazz, Contemporary, Lyrical and Classical Ballet. Whether you’re a complete beginner or someone who wants to strengthen and refine your basics, you’ll progress at your own pace with clear guidance and individual corrections. No experience is needed and there is no pressure to be perfect. Just come as you are and enjoy the joy of dancing.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
+  <!-- New Year offer: hides itself on January 11, then you can delete this section -->
+  <section id="new-year" class="section newyear on-dark" data-until="2027-01-11">
     <div class="wrap">
-      <div class="offer on-dark">
-        <div class="offer-text">
-          <span class="tag-label">New student offer</span>
-          <h2>Your first 3 classes for $33</h2>
-          <p class="lead">Not sure which class is for you? Try three different ones. That’s $11 a class, and no experience needed.</p>
-          <p class="offer-terms">Valid for 1 month from purchase. New students only, once per person.</p>
+      <div class="head">
+        <h2>New year, new moves</h2>
+        <p>Try something new in 2027, in Griffintown or Saint-Laurent. All levels welcome.</p>
+      </div>
+      <div class="deal">
+        <p class="side"><b>8 classes</b>$15.47 each instead of $20.62</p>
+        <p class="price"><s><span class="sr-only">Regular price: </span>$165</s><span class="sr-only">New Year price: </span>$123.75</p>
+        <p class="side"><b>25% off</b>Until January 10</p>
+      </div>
+      <div class="center">
+        <a class="btn btn-lime" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Get my 8 classes</a>
+        <p class="small">On the booking page, open <strong>Packs</strong> and choose <strong>8 Class Pass</strong>. Valid for 3 months.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bring a friend offer: hides itself on February 1, then you can delete this section -->
+  <section id="friend" class="section friend on-dark" data-until="2027-02-01">
+    <div class="wrap">
+      <div class="head">
+        <h2>Bring a friend for free</h2>
+        <p>All January, bring any friend who’s new to my classes. Each invited friend gets a free class.</p>
+      </div>
+      <ol class="three">
+        <li><b>1</b><span>Your friend <a href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">creates a free account</a>.</span></li>
+        <li><b>2</b><span>They email me their name, your name and the class you’re coming to.</span></li>
+        <li><b>3</b><span>I book their free spot for them.</span></li>
+      </ol>
+      <div class="center">
+        <a class="btn btn-lime" href="mailto:contact@manoellacavalcanti.com?subject=Free%20January%20class%20with%20a%20friend&amp;body=Hi%20Manoella%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20come%20to%20a%20free%20class%20with%20a%20friend%20in%20January.%0D%0A%0D%0AMy%20name%3A%0D%0AEmail%20I%20used%20for%20my%20account%3A%0D%0AFriend%20who%20invited%20me%3A%0D%0AClass%20and%20date%3A%0D%0A%0D%0AI%E2%80%99ve%20already%20created%20my%20account%20on%20the%20booking%20page.%0D%0A">Email me to join</a>
+        <p class="small">Your friend sends this email before the class.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Classes: each arch opens the panel with the same name below -->
+  <section id="classes" class="section">
+    <div class="wrap">
+      <div class="head">
+        <h2>Find your class</h2>
+        <p>Five ways to move. No experience needed for any of them.</p>
+      </div>
+      <div class="arches" role="tablist" aria-label="Classes">
+        <button class="arch" type="button" role="tab" id="t-zumba" aria-controls="p-zumba"><img src="images/class-zumba.webp" alt="" width="600" height="900" loading="lazy"><span>Zumba</span></button>
+        <button class="arch" type="button" role="tab" id="t-ballet" aria-controls="p-ballet"><img src="images/class-ballet-fitness.webp" alt="" width="600" height="900" loading="lazy"><span>Ballet Fitness</span></button>
+        <button class="arch" type="button" role="tab" id="t-jazz" aria-controls="p-jazz"><img src="images/class-jazz-funk.webp" alt="" width="600" height="900" loading="lazy"><span>Jazz Funk</span></button>
+        <button class="arch" type="button" role="tab" id="t-technique" aria-controls="p-technique"><img src="images/class-dance-technique.webp" alt="" width="551" height="827" loading="lazy"><span>Dance Technique</span></button>
+        <button class="arch" type="button" role="tab" id="t-mobility" aria-controls="p-mobility"><img src="images/class-mobility.webp" alt="" width="600" height="900" loading="lazy"><span>Mobility/Stretch</span></button>
+      </div>
+      <div class="panels">
+        <div class="panel" role="tabpanel" id="p-zumba" aria-labelledby="t-zumba">
+          <h3>More party than workout</h3>
+          <p>Latin and international music with easy-to-follow choreography. It’s a full-body cardio session for endurance, coordination and mood, and you go at your own pace.</p>
+          <dl class="facts"><div><dt>When</dt><dd>Wednesday 6:00 pm, Friday 7:15 pm, Sunday 11:00 am</dd></div><div><dt>Wear</dt><dd>Sneakers or comfortable athletic shoes</dd></div></dl>
+          <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Book Zumba</a>
         </div>
-        <div class="offer-side">
-          <div class="offer-price">$33</div>
-          <a class="btn btn-light" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Get the intro offer</a>
+        <div class="panel" role="tabpanel" id="p-ballet" aria-labelledby="t-ballet">
+          <h3>Intensity meets elegance</h3>
+          <p>A full-body circuit inspired by classical ballet. Resistance, rhythm and continuous movement strengthen your muscles, tone your body and improve your posture.</p>
+          <dl class="facts"><div><dt>When</dt><dd>Tuesday 7:00 pm, Sunday 1:00 pm</dd></div><div><dt>Wear</dt><dd>Grip socks, ballet shoes or bare feet</dd></div></dl>
+          <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Book Ballet Fitness</a>
+        </div>
+        <div class="panel" role="tabpanel" id="p-jazz" aria-labelledby="t-jazz">
+          <h3>Commercial choreography</h3>
+          <p>Jazz technique with the groove and attitude of hip-hop and funk. Warm up, learn the fundamentals, then dance a full choreography. You leave with a new routine and a big smile.</p>
+          <dl class="facts"><div><dt>When</dt><dd>Wednesday 8:00 pm</dd></div><div><dt>Wear</dt><dd>Sneakers or comfortable athletic shoes</dd></div></dl>
+          <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Book Jazz Funk</a>
+        </div>
+        <div class="panel" role="tabpanel" id="p-technique" aria-labelledby="t-technique">
+          <h3>Start dancing, or come back to it</h3>
+          <p>Real technique for adults, in a supportive room. Jazz, contemporary, lyrical and classical ballet in one class, with clear guidance and individual corrections.</p>
+          <dl class="facts"><div><dt>When</dt><dd>Tuesday 8:00 pm</dd></div><div><dt>Wear</dt><dd>Dance socks, ballet shoes or jazz shoes</dd></div></dl>
+          <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Book Dance Technique</a>
+        </div>
+        <div class="panel" role="tabpanel" id="p-mobility" aria-labelledby="t-mobility">
+          <h3>Move more freely</h3>
+          <p>Gentle and active exercises for flexibility, mobility and body awareness. You build strength and control through your whole range of motion.</p>
+          <dl class="facts"><div><dt>When</dt><dd>Tuesday 6:00 pm, Wednesday 7:00 pm, Friday 12:00 pm, Sunday 12:00 pm</dd></div><div><dt>Wear</dt><dd>Grip socks, ballet shoes or bare feet</dd></div></dl>
+          <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Book Mobility/Stretch</a>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section-wash">
-    <div class="wrap about">
-      <img class="photo photo-about" src="images/manoella-profile-picture.jpg" alt="Manoella, dance instructor" width="800" height="800">
-      <div class="about-text">
-        <h2>Meet your instructor</h2>
-        <p>Hi, I’m Manoella! I’ve been teaching dance for over 15 years in Brazil, the UAE and Canada. I’m a CDTA certified ballet teacher, PBT certified teacher, Zumba & CIRCL Mobility instructor and certified Ballet Fitness instructor.</p>
-        <p>My classes are for dancers and non-dancers alike. Whether you want to sweat, stretch, improve your technique or simply enjoy moving to music, you’ll feel welcome. Come as you are!</p>
+  <!-- New student offer -->
+  <section id="intro" class="section offer">
+    <div class="wrap">
+      <!-- Photos: they change on their own, or with the arrows. Timing is in site.js. -->
+      <div class="slides">
+        <img class="slide is-on" src="images/in-class.webp" alt="Students stretching on both sides of the studio, with Manoella leading in the mirror between them" width="1200" height="800" loading="lazy">
+        <img class="slide" src="images/slide-reach.webp" alt="Manoella and a student stretching in a low lunge, each with one arm reaching up" width="1200" height="800" loading="lazy">
+        <img class="slide" src="images/slide-class.webp" alt="Manoella smiling as she leads a class, one arm raised, with students reflected in the mirror" width="1200" height="800" loading="lazy">
+        <img class="slide" src="images/slide-mobility.webp" alt="Manoella in a deep hip stretch on the studio floor" width="1200" height="800" loading="lazy">
+        <img class="slide" src="images/slide-dance.webp" alt="Manoella and a student dancing in front of the studio mirror" width="1200" height="800" loading="lazy">
+        <img class="slide" src="images/slide-stretch.webp" alt="Manoella in a kneeling side stretch on a mat" width="1200" height="800" loading="lazy">
+        <button class="slides-btn slides-prev" type="button" aria-label="Previous photo"></button>
+        <button class="slides-btn slides-pause" type="button" aria-label="Pause the photos" aria-pressed="false"></button>
+        <button class="slides-btn slides-next" type="button" aria-label="Next photo"></button>
+      </div>
+      <div class="offer-card">
+        <h2>Your first 3 classes</h2>
+        <p class="price">$33</p>
+        <p>Not sure which class is for you? Try three different ones, for $11 each.</p>
+        <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Get the intro offer</a>
+        <p class="small">On the booking page, open <strong>Packs</strong> and choose <strong>Intro Offer</strong>.</p>
+        <p class="small">New students only, once per person. Valid for 1 month.</p>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap stack">
-      <h2>Good to know</h2>
-      <div class="faq">
-        <div class="faq-item"><h3>I bought a class pack. How do I book?</h3><p>Tap <strong>Book now</strong>, sign in with the account you used to buy your class pack and pick your class. It’s applied automatically, no card needed.</p></div>
-        <div class="faq-item"><h3>Do I need an account?</h3><p>Yes. Creating a free account takes a minute and lets you book classes and use your class packs.</p></div>
-        <div class="faq-item"><h3>I’ve never danced before. Can I come?</h3><p>Yes! Every class is open to all levels. Zumba, Ballet Fitness and Mobility/Stretch are great places to start.</p></div>
-        <div class="faq-item"><h3>What should I wear and bring?</h3><p>Wear comfortable clothing that lets you move freely. For Zumba and Jazz Funk, we recommend sneakers or other comfortable athletic shoes. For dance technique classes, we recommend dance socks, ballet shoes or jazz shoes. For Ballet Fitness and Mobility/Stretch, we recommend grip socks, ballet shoes or bare feet.</p></div>
-        <div class="faq-item"><h3>Can I cancel?</h3><p>Yes, up to 24 hours before your class starts. Cancellations made less than 24 hours before class may not be eligible for a refund or credit. Need help cancelling? Just email me.</p></div>
-        <div class="faq-item"><h3>Which studio should I pick?</h3><p>Griffintown has classes Tuesday, Wednesday and Sunday. Saint-Laurent has classes on Friday. The booking page shows the studio for each class.</p></div>
+  <!-- Weekly schedule: keep it the same as Ubindi -->
+  <section id="book" class="section book on-dark">
+    <div class="wrap">
+      <div class="head">
+        <h2>Your week, in motion</h2>
+        <p>Every class is 50 minutes. Tap one to book it.</p>
+      </div>
+      <div class="week">
+        <div class="day"><h3>Tuesday</h3><p>Griffintown</p><ul>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Mobility/Stretch</b>6:00 pm</a></li>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Ballet Fitness</b>7:00 pm</a></li>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Dance Technique</b>8:00 pm</a></li>
+        </ul></div>
+        <div class="day"><h3>Wednesday</h3><p>Griffintown</p><ul>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Zumba</b>6:00 pm</a></li>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Mobility/Stretch</b>7:00 pm</a></li>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Jazz Funk</b>8:00 pm</a></li>
+        </ul></div>
+        <div class="day"><h3>Friday</h3><p>Saint-Laurent</p><ul>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Mobility/Stretch</b>12:00 pm</a></li>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Zumba</b>7:15 pm</a></li>
+          <li class="soon" data-until="2027-01-22">Friday classes start January 22</li>
+        </ul></div>
+        <div class="day"><h3>Sunday</h3><p>Griffintown</p><ul>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Zumba</b>11:00 am</a></li>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Mobility/Stretch</b>12:00 pm</a></li>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Ballet Fitness</b>1:00 pm</a></li>
+        </ul></div>
+      </div>
+
+      <div class="live">
+        <div class="head">
+          <h2>Book in three steps</h2>
+        </div>
+        <ol class="three">
+          <li><b>1</b><span>Find your class in the live calendar and tap <strong>Register</strong>.</span></li>
+          <li><b>2</b><span>Sign in, or create your free account. It takes a minute.</span></li>
+          <li><b>3</b><span>Pay by card, or use your class pack.</span></li>
+        </ol>
+        <div class="widget">
+          <iframe src="https://app.ubindi.com/Manoella.Cavalcanti/embed" name="UbindiFrame" title="Class schedule and booking" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="center"><a class="btn btn-ghost" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Open the calendar full screen</a></div>
       </div>
     </div>
   </section>
 
-  <section id="contact" class="section contact on-dark">
-    <div class="wrap contact-row">
-      <div class="contact-text">
-        <h2>Questions? I’m happy to help.</h2>
-        <p>Email me at <strong>contact@manoellacavalcanti.com</strong> or find me on Instagram <strong>@manoc</strong></p>
+  <section id="prices" class="section">
+    <div class="wrap">
+      <div class="head">
+        <h2>The more you dance, the less you pay</h2>
+        <p>Mix and match any 50-minute class, at either studio.</p>
       </div>
-      <div class="contact-actions">
-        <a class="btn btn-ghost" href="https://www.instagram.com/manoc/">Instagram @manoc</a>
+      <div class="cards">
+        <div class="card"><h3>1 class</h3><p class="price">$25</p><p class="save">Drop in</p><p class="small">Valid 1 month</p><a class="btn btn-line" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Book 1 class</a></div>
+        <div class="card"><h3>4 classes</h3><p class="price">$92</p><p class="save">$23 per class</p><p class="small">Valid 1 month</p><a class="btn btn-line" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Buy 4 classes</a></div>
+        <div class="card"><h3>8 classes</h3><!-- New Year price until January 10, then the regular price shows by itself --><div data-until="2027-01-11"><p class="price"><s><span class="sr-only">Regular price: </span>$165</s><span class="sr-only">New Year price: </span>$123.75</p><p class="save">$15.47 per class<br>until January 10</p></div><div data-from="2027-01-11" hidden><p class="price">$165</p><p class="save">$20.62 per class</p></div><p class="small">Valid 3 months</p><a class="btn btn-line" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Buy 8 classes</a></div>
+        <div class="card"><h3>12 classes</h3><p class="price">$219</p><p class="save">$18.25 per class</p><p class="small">Valid 3 months</p><a class="btn btn-line" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Buy 12 classes</a></div>
       </div>
+      <div class="notes">
+        <p>To buy, open <strong>Packs</strong> on the booking page. When you book, sign in with the same account and your pack is applied automatically.</p>
+        <p>Packs are for the buyer only. Workshops and private classes aren’t included.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="wrap">
+      <div class="head">
+        <h2>Hi, I’m Manoella!</h2>
+        <p>My classes are for dancers and non-dancers alike. Whether you want to sweat, stretch, improve your technique or simply enjoy moving to music, you’ll feel welcome.</p>
+      </div>
+      <div class="trio">
+        <ul class="creds">
+          <li><b>15+ years</b>teaching dance</li>
+          <li><b>Ballet</b>CDTA and PBT certified teacher</li>
+        </ul>
+        <img src="images/manoella.webp" alt="Portrait of Manoella Cavalcanti" width="800" height="1000" loading="lazy">
+        <ul class="creds">
+          <li><b>3 countries</b>Brazil, the UAE and Canada</li>
+          <li><b>Fitness</b>Zumba, CIRCL Mobility and Ballet Fitness instructor</li>
+        </ul>
+      </div>
+      <a class="btn btn-lime portfolio" href="https://manoellacavalcanti.com" target="_blank" rel="noopener">See my portfolio</a>
+    </div>
+  </section>
+
+  <section id="studios" class="section">
+    <div class="wrap">
+      <div class="head"><h2>2 locations in Montreal</h2></div>
+      <div class="two">
+        <div class="studio"><h3>Griffintown</h3><address>Belle Forme Brésil<br>660 Rue Bridge</address><p>Tuesday, Wednesday and Sunday</p><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Belle+Forme+Br%C3%A9sil%2C+660+Rue+Bridge%2C+Montreal" target="_blank" rel="noopener">Get directions<span class="sr-only"> to Griffintown</span></a></div>
+        <div class="studio"><h3>Saint-Laurent</h3><address>Beforme Pilates Studio<br>819 Décarie</address><p>Friday</p><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Beforme+Pilates+Studio%2C+819+D%C3%A9carie%2C+Montreal" target="_blank" rel="noopener">Get directions<span class="sr-only"> to Saint-Laurent</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section faq">
+    <div class="wrap">
+      <div class="head"><h2>Good to know</h2></div>
+      <div class="two">
+        <div>
+          <details><summary>I’ve never danced before. Can I come?</summary><p>Yes! Every class is open to all levels. Zumba, Ballet Fitness and Mobility/Stretch are great places to start.</p></details>
+          <details><summary>What should I wear?</summary><p>Comfortable clothing that lets you move freely. Each class above lists the best shoes or socks for it.</p></details>
+          <details><summary>Can I cancel?</summary><p>Yes, up to 24 hours before your class starts. Cancellations made less than 24 hours before class may not be eligible for a refund or credit. Need help cancelling? Just email me.</p></details>
+        </div>
+        <div>
+          <details><summary>Do I need an account?</summary><p>Yes. Creating a free account takes a minute and lets you book classes and use your class packs.</p></details>
+          <details><summary>I bought a class pack. How do I book?</summary><p>Pick your class on the booking page and sign in with the account you used to buy your pack. It’s applied automatically, no card needed.</p></details>
+          <details><summary>My class pack isn’t showing. What now?</summary><p>Check that you’re signed in with the account you used to buy it. Still not there? Email me and I’ll book you in.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="wrap">
+      <div class="head">
+        <h2>See you in class?</h2>
+        <p>Book your spot, or ask me anything first. I’m happy to help.</p>
+      </div>
+      <div class="pair">
+        <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Book a class</a>
+        <a class="btn btn-line" href="https://www.instagram.com/manoc/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      <p class="mail"><a href="mailto:contact@manoellacavalcanti.com">contact@manoellacavalcanti.com</a></p>
+      <img src="images/pose-floor.webp" alt="Manoella arched back close to the floor, looking at the camera upside down" width="673" height="798" loading="lazy">
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer">MOVE DANSE TRAIN with Manoella Cavalcanti</footer>
+<footer class="foot">
+  <p class="logo"><span>MOVE</span><span>DANSE</span><span>TRAIN</span></p>
+  <p>with Manoella Cavalcanti</p>
+  <div class="social">
+    <a href="https://www.instagram.com/manoc/" target="_blank" rel="noopener" aria-label="Instagram @manoc"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"/></svg></a>
+    <a href="https://www.facebook.com/p/Manoella-Cavalcanti-100066527471865/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M13.6 22v-8.2h2.8l.5-3.4h-3.3V8.3c0-1 .4-1.8 1.9-1.8H17V3.6c-.4-.1-1.300-.2-2.300-.2-2.700 0-4.500 1.600-4.500 4.500v2.500H7.200v3.400h3V22z"/></svg></a>
+    <a href="https://www.youtube.com/@mmanoellaacgs" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M5 5h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3zm5 3.700v6.600l5.600-3.300z"/></svg></a>
+  </div>
+</footer>
+
+<!-- Phones only: booking buttons that stay at the bottom of the screen -->
+<div class="bar">
+  <a class="btn btn-line" href="#prices">See prices</a>
+  <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Book a class</a>
+</div>
 
 </body>
 </html>

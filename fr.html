@@ -5,244 +5,328 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MOVE DANSE TRAIN | Cours de danse et de mise en forme à Montréal</title>
 <meta name="description" content="Zumba, Ballet Fitness, Jazz Funk, Mobilité/Étirements et Technique de danse à Griffintown et à Saint-Laurent. Cours de 50 minutes pour tous les niveaux. Nouveaux clients : 3 cours pour 33 $.">
-<link rel="alternate" hreflang="en" href="index.html">
+<meta name="theme-color" content="#DCE026">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Venez comme vous êtes. Repartez en dansant.">
+<meta property="og:description" content="Cours de danse et de mise en forme avec Manoella Cavalcanti à Montréal. Nouveaux clients : 3 cours pour 33 $.">
+<meta property="og:image" content="https://classes.manoellacavalcanti.com/images/hero.jpg">
+<link rel="canonical" href="https://classes.manoellacavalcanti.com/fr.html">
+<link rel="alternate" hreflang="en" href="https://classes.manoellacavalcanti.com/">
+<link rel="alternate" hreflang="fr" href="https://classes.manoellacavalcanti.com/fr.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@800;900&amp;family=Red+Hat+Text:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<script src="slides.js" defer></script>
+<script src="site.js" defer></script>
 </head>
 <body>
 
-<header class="site-header">
-  <div class="wrap header-row">
-    <a class="brand" href="#top">Cours avec Manoella Cavalcanti</a>
-    <nav class="nav" aria-label="Principal">
-      <a href="#book">Horaire</a>
+<header class="top">
+  <div class="wrap top-row">
+    <nav class="links" aria-label="Principal">
       <a href="#classes">Cours</a>
+      <a href="#book">Horaire</a>
       <a href="#prices">Tarifs</a>
-      <a href="#contact">Contact</a>
-      <span class="lang"><a href="index.html" lang="en">EN</a> / <strong>FR</strong></span>
-      <a class="btn btn-griff btn-small" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Réserver un cours</a>
     </nav>
+    <details class="menu">
+      <summary>Menu</summary>
+      <nav aria-label="Menu">
+        <a href="#classes">Cours</a>
+        <a href="#book">Horaire</a>
+        <a href="#prices">Tarifs</a>
+        <a href="#about">À propos</a>
+      </nav>
+    </details>
+    <a class="logo" href="#top" aria-label="MOVE DANSE TRAIN, retour en haut"><span>MOVE</span><span>DANSE</span><span>TRAIN</span></a>
+    <div class="top-end">
+      <a class="only-wide" href="#about">À propos</a>
+      <a href="index.html" lang="en" hreflang="en" aria-label="English">EN</a>
+      <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Réserver un cours</a>
+    </div>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- New Year 2027 hero: ends January 10, then put the regular hero back -->
-  <section class="ny-hero">
-    <div class="ny-hero-row">
-      <!-- Hero photos: they change on their own, or with the arrows. Timing is in slides.js. -->
-      <div class="hero-slides ny-hero-photo">
-        <img class="slide is-on" src="images/hero.jpg" alt="Manoella prenant la pose dans un studio de danse, avec les logos MOVE DANSE TRAIN, Ballet Fitness et Zumba" width="1200" height="800">
-        <img class="slide" src="images/hero-class.jpg" alt="Manoella souriante pendant un cours, un bras levé, avec des élèves dans le miroir" width="1200" height="800">
-        <img class="slide" src="images/hero-red-coat.jpg" alt="Manoella en manteau rouge, penchée vers l’arrière sur une main, un bras dans les airs" width="1200" height="800">
-        <img class="slide" src="images/hero-mobility.jpg" alt="Manoella dans un étirement profond des hanches, au sol du studio" width="1200" height="800">
-        <img class="slide" src="images/hero-stretch-class.jpg" alt="Manoella et des élèves en étirement latéral, dans le miroir du studio" width="1200" height="800">
-        <img class="slide" src="images/hero-mat-stretch.jpg" alt="Manoella à genoux sur un tapis, en étirement latéral" width="1200" height="800">
-        <img class="slide" src="images/hero-dance-class.jpg" alt="Manoella et une élève qui dansent devant le miroir du studio" width="1200" height="800">
-        <img class="slide" src="images/hero-floor-pose.jpg" alt="Manoella cambrée près du sol, regardant l’objectif la tête en bas" width="1200" height="800">
-        <button class="slides-arrow slides-prev" type="button" aria-label="Photo précédente" title="Photo précédente"></button>
-        <button class="slides-arrow slides-next" type="button" aria-label="Photo suivante" title="Photo suivante"></button>
-        <input class="slides-pause" type="checkbox" aria-label="Mettre les photos en pause" title="Mettre les photos en pause">
+  <!-- Hero: one photo and its mirror image -->
+  <section class="hero">
+    <h1><span>Venez comme vous êtes.</span><span>Repartez en dansant.</span></h1>
+    <div class="stage">
+      <div class="pitch">
+        <p>Cours de danse et de mise en forme de 50 minutes avec Manoella Cavalcanti, à Griffintown et à Saint-Laurent. Pour tous les niveaux.</p>
+        <div class="pair">
+          <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Réserver un cours</a>
+          <a class="btn btn-line" href="#intro">Essai : 3 pour 33 $</a>
+        </div>
       </div>
-      <div class="ny-hero-text">
-        <h1>Nouvelle année, nouveaux&nbsp;pas</h1>
-        <p class="lead">Essayez quelque chose de nouveau en 2027. <span class="ny-hero-where">8 cours à Griffintown ou à Saint-Laurent, pour tous les niveaux.</span></p>
-        <div>
-          <p class="ny-price"><span class="sr-only">Prix du Nouvel An : </span>123,75 $</p>
-          <p><strong>8 cours</strong>, <s><span class="sr-only">Prix courant : </span>165 $</s><br><strong>15,47 $ par cours</strong> au lieu de 20,62 $</p>
-        </div>
-        <div class="btn-row">
-          <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Obtenir mes 8 cours</a>
-          <a class="btn btn-line" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Réserver un cours</a>
-        </div>
-        <p class="ny-hero-note">Offre valide jusqu’au 10 janvier. En janvier, vous pouvez aussi <a href="#friend">amener un·e ami·e gratuitement</a>.</p>
+      <div class="mirror">
+        <img src="images/pose-red-coat.webp" alt="Manoella en manteau rouge, penchée vers l’arrière sur une main, un bras dans les airs, face à son reflet" width="764" height="756" fetchpriority="high">
+        <img src="images/pose-red-coat.webp" alt="" width="764" height="756">
       </div>
     </div>
   </section>
 
-  <!-- Bring a friend offer: ends January 31, then delete this section -->
-  <section id="friend" class="section section-friend">
-    <div class="wrap about">
-      <div class="about-text">
-        <h2>Amenez un·e ami·e gratuitement</h2>
-        <p class="lead">Un premier cours, c’est plus facile avec quelqu’un qu’on connaît. En janvier, amenez les ami·e·s qui n’ont jamais suivi mes cours : chaque ami·e invité·e a droit à un cours gratuit.</p>
-      </div>
-      <div class="path">
-        <ol class="steps">
-          <li>Votre ami·e <a href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">crée un compte gratuit</a>.</li>
-          <li>Avant le cours, il ou elle m’écrit avec son nom, le vôtre et le cours choisi.</li>
-          <li>Je réserve sa place gratuite.</li>
-        </ol>
-        <a class="btn btn-griff" href="mailto:contact@manoellacavalcanti.com?subject=Cours%20gratuit%20de%20janvier%20avec%20un%C2%B7e%20ami%C2%B7e&amp;body=Bonjour%20Manoella%2C%0D%0A%0D%0AJ%E2%80%99aimerais%20venir%20%C3%A0%20un%20cours%20gratuit%20avec%20un%C2%B7e%20ami%C2%B7e%20en%20janvier.%0D%0A%0D%0AMon%20nom%20%3A%0D%0ACourriel%20utilis%C3%A9%20pour%20mon%20compte%20%3A%0D%0APersonne%20qui%20m%E2%80%99invite%20%3A%0D%0ACours%20et%20date%20%3A%0D%0A%0D%0AJ%E2%80%99ai%20d%C3%A9j%C3%A0%20cr%C3%A9%C3%A9%20mon%20compte%20sur%20la%20page%20de%20r%C3%A9servation.%0D%0A">M’écrire pour participer</a>
-        <p class="small">Votre ami·e envoie ce courriel à contact@manoellacavalcanti.com.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="prices" class="section section-wash">
-    <div class="wrap stack">
-      <div>
-        <h2>Tarifs et forfaits</h2>
-        <p class="lead">Achetez un cours à l’unité ou économisez avec un forfait. Jusqu’au 10 janvier, le forfait 8 cours est à 25 % de rabais.</p>
-      </div>
-      <div class="price-board">
-        <div class="price-list">
-          <div class="price-row price-row-intro">
-            <div class="price-row-name">Offre découverte : 3 cours <span class="price-row-tag">Nouveaux clients</span><small>11 $ par cours · valide 1 mois · une fois par personne</small></div>
-            <span class="price-row-fill" aria-hidden="true"></span>
-            <div class="price-row-amount">33 $</div>
-          </div>
-          <div class="price-row">
-            <div class="price-row-name">À l’unité : 1 cours<small>Valide 1 mois</small></div>
-            <span class="price-row-fill" aria-hidden="true"></span>
-            <div class="price-row-amount">25 $</div>
-          </div>
-          <div class="price-row">
-            <div class="price-row-name">4 cours<small>23 $ par cours · valide 1 mois</small></div>
-            <span class="price-row-fill" aria-hidden="true"></span>
-            <div class="price-row-amount">92 $</div>
-          </div>
-          <div class="price-row price-row-pick">
-            <div class="price-row-name">8 cours <span class="price-row-tag-ny">Choix du Nouvel An</span><small>15,47 $ par cours · valide 3 mois</small></div>
-            <span class="price-row-fill" aria-hidden="true"></span>
-            <div class="price-row-amount"><s><span class="sr-only">Prix courant : </span>165 $</s> <span class="sr-only">Prix du Nouvel An : </span>123,75 $</div>
-          </div>
-          <div class="price-row">
-            <div class="price-row-name">12 cours <small>18,25 $ par cours · valide 3 mois</small></div>
-            <span class="price-row-fill" aria-hidden="true"></span>
-            <div class="price-row-amount">219 $</div>
-          </div>
-        </div>
-        <div class="price-info">
-          <h3>Bon à savoir</h3>
-          <ul>
-            <li>Utilisez votre forfait pour tous les cours de 50 minutes, dans les deux studios.</li>
-            <li>Les ateliers et les cours privés ne sont pas inclus.</li>
-            <li>Les forfaits sont réservés à l’acheteur.</li>
-            <li>Au moment de réserver, connectez-vous avec le compte utilisé pour acheter votre forfait. Il s’applique automatiquement.</li>
-          </ul>
-          <a class="btn btn-griff btn-block" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Acheter un forfait</a>
-          <p class="price-info-note">Notre page de réservation s’ouvre dans un nouvel onglet. Votre forfait n’apparaît pas? Écrivez-moi et je vous inscris.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="book" class="section book on-dark">
-    <div class="wrap book-grid">
-      <div class="book-side">
-        <div>
-          <span class="tag-label">Horaire en direct</span>
-          <h2>Réservez votre cours</h2>
-        </div>
-        <ol class="book-steps-v">
-          <li><strong>Parcourez l’horaire</strong> ci-dessous pour trouver votre cours.</li>
-          <li><strong>Appuyez sur Réserver maintenant</strong> pour vous connecter ou créer votre compte gratuit.</li>
-          <li><strong>Utilisez votre forfait</strong> ou payez par carte.</li>
-        </ol>
-        <a class="btn btn-light book-cta" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Réserver maintenant</a>
-        <div class="glance" id="schedule">
-          <h3>La semaine en un coup d’œil</h3>
-          <div class="glance-day">
-            <div class="glance-head">Mardi<span class="pill pill-griff">Griffintown</span></div>
-            <ul><li><span>18 h</span>Mobilité/Étirements</li><li><span>19 h</span>Ballet Fitness</li><li><span>20 h</span>Technique de danse</li></ul>
-          </div>
-          <div class="glance-day">
-            <div class="glance-head">Mercredi<span class="pill pill-griff">Griffintown</span></div>
-            <ul><li><span>18 h</span>Zumba</li><li><span>19 h</span>Mobilité/Étirements</li><li><span>20 h</span>Jazz Funk</li></ul>
-          </div>
-          <div class="glance-day">
-            <div class="glance-head">Vendredi<span class="pill pill-stl">Saint-Laurent</span></div>
-            <ul><li><span>12 h</span>Mobilité/Étirements</li><li><span>19 h 15</span>Zumba</li></ul>
-          </div>
-          <div class="glance-day">
-            <div class="glance-head">Dimanche<span class="pill pill-griff">Griffintown</span></div>
-            <ul><li><span>11 h</span>Zumba</li><li><span>12 h</span>Mobilité/Étirements</li><li><span>13 h</span>Ballet Fitness</li></ul>
-          </div>
-        </div>
-        <p class="book-help">Votre forfait n’apparaît pas, ou besoin d’aide? Écrivez à <a href="mailto:contact@manoellacavalcanti.com">contact@manoellacavalcanti.com</a> et je vous inscris.</p>
-      </div>
-      <div class="book-widget">
-        <iframe src="https://app.ubindi.com/Manoella.Cavalcanti/embed" name="UbindiFrame" title="Horaire des cours et réservation" allowfullscreen></iframe>
-      </div>
-    </div>
-  </section>
-
-  <section id="classes" class="section">
-    <div class="wrap stack">
-      <h2>Trouvez votre cours</h2>
-      <div class="classes">
-        <div class="class"><img class="photo photo-card" src="images/zumba-cover.jpg" alt="Cours de Zumba" width="800" height="600"><h3>Zumba</h3><p>La Zumba est un entraînement de danse amusant et énergique qui combine des musiques latines et internationales avec des chorégraphies faciles à suivre. Elle s’adresse à tout le monde : aucune expérience en danse n’est requise, et vous pouvez y aller à votre rythme. Chaque cours est une séance de cardio complète qui améliore l’endurance, la coordination et l’humeur, tout en ressemblant plus à une fête qu’à un entraînement.</p></div>
-        <div class="class"><img class="photo photo-card" src="images/ballet-fitness-cover.jpg" alt="Cours de Ballet Fitness" width="800" height="600"><h3>Ballet Fitness</h3><p>Le Ballet Fitness est un circuit intense pour tout le corps qui combine exercices aérobiques et anaérobiques pour stimuler votre métabolisme, développer une musculature élancée, et sculpter et tonifier l’ensemble du corps. Intensité et élégance vont de pair.
-          Inspirée du ballet classique, cette méthode allie résistance, rythme et mouvement continu pour créer un entraînement qui brûle beaucoup de calories tout en renforçant vos muscles et en améliorant votre posture. Chaque cours est conçu pour sculpter et raffiner chaque détail de votre silhouette. C’est accessible, efficace et transformateur.</p></div>
-        <div class="class"><img class="photo photo-card" src="images/mobility-cover.jpg" alt="Cours de Mobilité/Étirements" width="800" height="600"><h3>Mobilité/Étirements</h3><p>Un cours de mouvement axé sur la souplesse, la mobilité, l’amplitude de mouvement active et la conscience corporelle. Vous enchaînerez des exercices doux et actifs conçus pour vous aider à bouger plus librement, à gagner en souplesse et à développer force et contrôle dans toute votre amplitude de mouvement. Convient à tous les niveaux.</p></div>
-        <div class="class"><img class="photo photo-card" src="images/jazz-funk-cover.JPG" alt="Cours de Jazz Funk" width="800" height="600"><h3>Jazz Funk</h3><p>Le Jazz Funk est un cours de danse plein d’énergie qui marie la technique du jazz au groove et à l’attitude du hip-hop et du funk. C’est audacieux, ludique et puissant, et c’est l’une des façons les plus amusantes de bouger.
-          Chaque cours commence par un échauffement, suivi des bases du jazz et du hip-hop, comme les isolations, les grooves et des mouvements nets et affirmés. Ensuite, on apprend une chorégraphie sur des succès actuels et des classiques : vous repartez avec une nouvelle routine et un grand sourire.</p></div>
-        <div class="class"><img class="photo photo-card" src="images/dance-technique-cover.jpg" alt="Cours de Technique de danse" width="800" height="600"><h3>Technique de danse</h3><p>Vous avez toujours voulu danser, ou vous êtes prêt·e à y revenir? Ce programme a été créé pour les adultes qui veulent bâtir une vraie technique dans un environnement accueillant et bienveillant. Chaque cours réunit quatre styles en une expérience complète : jazz, contemporain, lyrique et ballet classique. Que vous soyez tout à fait débutant·e ou que vous souhaitiez renforcer et peaufiner vos bases, vous progresserez à votre rythme grâce à des consignes claires et à des corrections individuelles. Aucune expérience n’est requise et il n’y a aucune pression d’être parfait·e. Venez comme vous êtes et savourez le plaisir de danser.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
+  <!-- New Year offer: hides itself on January 11, then you can delete this section -->
+  <section id="new-year" class="section newyear on-dark" data-until="2027-01-11">
     <div class="wrap">
-      <div class="offer on-dark">
-        <div class="offer-text">
-          <span class="tag-label">Offre découverte</span>
-          <h2>Vos 3 premiers cours pour 33 $</h2>
-          <p class="lead">Pas certain·e du cours qui vous convient? Essayez-en trois différents. C’est 11 $ par cours, aucune expérience requise.</p>
-          <p class="offer-terms">Valide 1 mois à partir de l’achat. Pour les nouveaux clients seulement, une fois par personne.</p>
+      <div class="head">
+        <h2>Nouvelle année, nouveaux pas</h2>
+        <p>Essayez quelque chose de nouveau en 2027, à Griffintown ou à Saint-Laurent. Pour tous les niveaux.</p>
+      </div>
+      <div class="deal">
+        <p class="side"><b>8 cours</b>15,47 $ chacun au lieu de 20,62 $</p>
+        <p class="price"><s><span class="sr-only">Prix courant : </span>165 $</s><span class="sr-only">Prix du Nouvel An : </span>123,75 $</p>
+        <p class="side"><b>25 % de rabais</b>Jusqu’au 10 janvier</p>
+      </div>
+      <div class="center">
+        <a class="btn btn-lime" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Obtenir mes 8 cours</a>
+        <p class="small">Sur la page de réservation, ouvrez <strong>Packs</strong> et choisissez <strong>8 Class Pass</strong>. Valide 3 mois.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bring a friend offer: hides itself on February 1, then you can delete this section -->
+  <section id="friend" class="section friend on-dark" data-until="2027-02-01">
+    <div class="wrap">
+      <div class="head">
+        <h2>Amenez un·e ami·e gratuitement</h2>
+        <p>En janvier, amenez les ami·e·s qui n’ont jamais suivi mes cours. Chaque ami·e invité·e a droit à un cours gratuit.</p>
+      </div>
+      <ol class="three">
+        <li><b>1</b><span>Votre ami·e <a href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">crée un compte gratuit</a>.</span></li>
+        <li><b>2</b><span>Il ou elle m’écrit avec son nom, le vôtre et le cours choisi.</span></li>
+        <li><b>3</b><span>Je réserve sa place gratuite.</span></li>
+      </ol>
+      <div class="center">
+        <a class="btn btn-lime" href="mailto:contact@manoellacavalcanti.com?subject=Cours%20gratuit%20de%20janvier%20avec%20un%C2%B7e%20ami%C2%B7e&amp;body=Bonjour%20Manoella%2C%0D%0A%0D%0AJ%E2%80%99aimerais%20venir%20%C3%A0%20un%20cours%20gratuit%20avec%20un%C2%B7e%20ami%C2%B7e%20en%20janvier.%0D%0A%0D%0AMon%20nom%20%3A%0D%0ACourriel%20utilis%C3%A9%20pour%20mon%20compte%20%3A%0D%0APersonne%20qui%20m%E2%80%99invite%20%3A%0D%0ACours%20et%20date%20%3A%0D%0A%0D%0AJ%E2%80%99ai%20d%C3%A9j%C3%A0%20cr%C3%A9%C3%A9%20mon%20compte%20sur%20la%20page%20de%20r%C3%A9servation.%0D%0A">M’écrire pour participer</a>
+        <p class="small">Votre ami·e envoie ce courriel avant le cours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Classes: each arch opens the panel with the same name below -->
+  <section id="classes" class="section">
+    <div class="wrap">
+      <div class="head">
+        <h2>Trouvez votre cours</h2>
+        <p>Cinq façons de bouger. Aucune expérience requise.</p>
+      </div>
+      <div class="arches" role="tablist" aria-label="Cours">
+        <button class="arch" type="button" role="tab" id="t-zumba" aria-controls="p-zumba"><img src="images/class-zumba.webp" alt="" width="600" height="900" loading="lazy"><span>Zumba</span></button>
+        <button class="arch" type="button" role="tab" id="t-ballet" aria-controls="p-ballet"><img src="images/class-ballet-fitness.webp" alt="" width="600" height="900" loading="lazy"><span>Ballet Fitness</span></button>
+        <button class="arch" type="button" role="tab" id="t-jazz" aria-controls="p-jazz"><img src="images/class-jazz-funk.webp" alt="" width="600" height="900" loading="lazy"><span>Jazz Funk</span></button>
+        <button class="arch" type="button" role="tab" id="t-technique" aria-controls="p-technique"><img src="images/class-dance-technique.webp" alt="" width="551" height="827" loading="lazy"><span>Technique de danse</span></button>
+        <button class="arch" type="button" role="tab" id="t-mobility" aria-controls="p-mobility"><img src="images/class-mobility.webp" alt="" width="600" height="900" loading="lazy"><span>Mobilité/Étirements</span></button>
+      </div>
+      <div class="panels">
+        <div class="panel" role="tabpanel" id="p-zumba" aria-labelledby="t-zumba">
+          <h3>Plus une fête qu’un entraînement</h3>
+          <p>Des musiques latines et internationales avec des chorégraphies faciles à suivre. Une séance de cardio complète pour l’endurance, la coordination et l’humeur, à votre rythme.</p>
+          <dl class="facts"><div><dt>Quand</dt><dd>Mercredi 18 h, vendredi 19 h 15, dimanche 11 h</dd></div><div><dt>Aux pieds</dt><dd>Espadrilles ou chaussures de sport confortables</dd></div></dl>
+          <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Réserver Zumba</a>
         </div>
-        <div class="offer-side">
-          <div class="offer-price">33 $</div>
-          <a class="btn btn-light" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Profiter de l’offre</a>
+        <div class="panel" role="tabpanel" id="p-ballet" aria-labelledby="t-ballet">
+          <h3>Intensité et élégance</h3>
+          <p>Un circuit pour tout le corps, inspiré du ballet classique. Résistance, rythme et mouvement continu renforcent vos muscles, tonifient votre corps et améliorent votre posture.</p>
+          <dl class="facts"><div><dt>Quand</dt><dd>Mardi 19 h, dimanche 13 h</dd></div><div><dt>Aux pieds</dt><dd>Chaussettes antidérapantes, chaussons de ballet ou pieds nus</dd></div></dl>
+          <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Réserver Ballet Fitness</a>
+        </div>
+        <div class="panel" role="tabpanel" id="p-jazz" aria-labelledby="t-jazz">
+          <h3>Chorégraphie commerciale</h3>
+          <p>La technique du jazz avec le groove et l’attitude du hip-hop et du funk. On s’échauffe, on apprend les bases, puis on danse une chorégraphie. Vous repartez avec une nouvelle routine et un grand sourire.</p>
+          <dl class="facts"><div><dt>Quand</dt><dd>Mercredi 20 h</dd></div><div><dt>Aux pieds</dt><dd>Espadrilles ou chaussures de sport confortables</dd></div></dl>
+          <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Réserver Jazz Funk</a>
+        </div>
+        <div class="panel" role="tabpanel" id="p-technique" aria-labelledby="t-technique">
+          <h3>Commencer à danser, ou y revenir</h3>
+          <p>Une vraie technique pour adultes, dans une ambiance bienveillante. Jazz, contemporain, lyrique et ballet classique en un seul cours, avec des consignes claires et des corrections individuelles.</p>
+          <dl class="facts"><div><dt>Quand</dt><dd>Mardi 20 h</dd></div><div><dt>Aux pieds</dt><dd>Chaussettes de danse, chaussons de ballet ou chaussures de jazz</dd></div></dl>
+          <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Réserver Technique de danse</a>
+        </div>
+        <div class="panel" role="tabpanel" id="p-mobility" aria-labelledby="t-mobility">
+          <h3>Bougez plus librement</h3>
+          <p>Des exercices doux et actifs pour la souplesse, la mobilité et la conscience corporelle. Vous développez force et contrôle dans toute votre amplitude de mouvement.</p>
+          <dl class="facts"><div><dt>Quand</dt><dd>Mardi 18 h, mercredi 19 h, vendredi 12 h, dimanche 12 h</dd></div><div><dt>Aux pieds</dt><dd>Chaussettes antidérapantes, chaussons de ballet ou pieds nus</dd></div></dl>
+          <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Réserver Mobilité/Étirements</a>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section-wash">
-    <div class="wrap about">
-      <img class="photo photo-about" src="images/manoella-profile-picture.jpg" alt="Manoella, professeure de danse" width="800" height="800">
-      <div class="about-text">
-        <h2>Votre professeure</h2>
-        <p>Bonjour, je m’appelle Manoella! J’enseigne la danse depuis plus de 15 ans, au Brésil, aux Émirats arabes unis et au Canada. Je suis professeure de ballet certifiée CDTA, professeure certifiée PBT, instructrice Zumba et CIRCL Mobility, et instructrice Ballet Fitness certifiée.</p>
-        <p>Mes cours s’adressent autant aux danseurs qu’aux non-danseurs. Que vous vouliez transpirer, vous étirer, perfectionner votre technique ou simplement bouger en musique, vous vous sentirez les bienvenus. Venez comme vous êtes!</p>
+  <!-- New student offer -->
+  <section id="intro" class="section offer">
+    <div class="wrap">
+      <!-- Photos: they change on their own, or with the arrows. Timing is in site.js. -->
+      <div class="slides">
+        <img class="slide is-on" src="images/in-class.webp" alt="Des élèves en étirement de chaque côté du studio, avec Manoella dans le miroir au centre" width="1200" height="800" loading="lazy">
+        <img class="slide" src="images/slide-reach.webp" alt="Manoella et une élève en fente basse, un bras tendu vers le haut" width="1200" height="800" loading="lazy">
+        <img class="slide" src="images/slide-class.webp" alt="Manoella souriante pendant un cours, un bras levé, avec des élèves dans le miroir" width="1200" height="800" loading="lazy">
+        <img class="slide" src="images/slide-mobility.webp" alt="Manoella dans un étirement profond des hanches, au sol du studio" width="1200" height="800" loading="lazy">
+        <img class="slide" src="images/slide-dance.webp" alt="Manoella et une élève qui dansent devant le miroir du studio" width="1200" height="800" loading="lazy">
+        <img class="slide" src="images/slide-stretch.webp" alt="Manoella à genoux sur un tapis, en étirement latéral" width="1200" height="800" loading="lazy">
+        <button class="slides-btn slides-prev" type="button" aria-label="Photo précédente"></button>
+        <button class="slides-btn slides-pause" type="button" aria-label="Mettre les photos en pause" aria-pressed="false"></button>
+        <button class="slides-btn slides-next" type="button" aria-label="Photo suivante"></button>
+      </div>
+      <div class="offer-card">
+        <h2>Vos 3 premiers cours</h2>
+        <p class="price">33 $</p>
+        <p>Pas certain·e du cours qui vous convient? Essayez-en trois différents, à 11 $ chacun.</p>
+        <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Profiter de l’offre</a>
+        <p class="small">Sur la page de réservation, ouvrez <strong>Packs</strong> et choisissez <strong>Intro Offer</strong>.</p>
+        <p class="small">Nouveaux clients seulement, une fois par personne. Valide 1 mois.</p>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap stack">
-      <h2>Bon à savoir</h2>
-      <div class="faq">
-        <div class="faq-item"><h3>J’ai acheté un forfait. Comment réserver?</h3><p>Appuyez sur <strong>Réserver maintenant</strong>, connectez-vous avec le compte utilisé pour acheter votre forfait et choisissez votre cours. Il s’applique automatiquement, sans carte.</p></div>
-        <div class="faq-item"><h3>Ai-je besoin d’un compte?</h3><p>Oui. Créer un compte gratuit prend une minute et vous permet de réserver vos cours et d’utiliser vos forfaits.</p></div>
-        <div class="faq-item"><h3>Je n’ai jamais dansé. Puis-je venir?</h3><p>Oui! Tous les cours sont ouverts à tous les niveaux. Zumba, Ballet Fitness et Mobilité/Étirements sont parfaits pour commencer.</p></div>
-        <div class="faq-item"><h3>Quoi porter et apporter?</h3><p>Portez des vêtements confortables qui vous permettent de bouger librement. Pour la Zumba et le Jazz Funk, nous recommandons des espadrilles ou d’autres chaussures de sport confortables. Pour les cours de technique de danse, nous recommandons des chaussettes de danse, des chaussons de ballet ou des chaussures de jazz. Pour le Ballet Fitness et Mobilité/Étirements, nous recommandons des chaussettes antidérapantes, des chaussons de ballet ou les pieds nus.</p></div>
-        <div class="faq-item"><h3>Puis-je annuler?</h3><p>Oui, jusqu’à 24 heures avant le début de votre cours. Les annulations faites moins de 24 heures avant le cours pourraient ne pas donner droit à un remboursement ou à un crédit. Besoin d’aide pour annuler? Écrivez-moi.</p></div>
-        <div class="faq-item"><h3>Quel studio choisir?</h3><p>Griffintown : mardi, mercredi et dimanche. Saint-Laurent : vendredi. La page de réservation indique le studio de chaque cours.</p></div>
+  <!-- Weekly schedule: keep it the same as Ubindi -->
+  <section id="book" class="section book on-dark">
+    <div class="wrap">
+      <div class="head">
+        <h2>Votre semaine en mouvement</h2>
+        <p>Chaque cours dure 50 minutes. Touchez un cours pour le réserver.</p>
+      </div>
+      <div class="week">
+        <div class="day"><h3>Mardi</h3><p>Griffintown</p><ul>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Mobilité/Étirements</b>18 h</a></li>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Ballet Fitness</b>19 h</a></li>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Technique de danse</b>20 h</a></li>
+        </ul></div>
+        <div class="day"><h3>Mercredi</h3><p>Griffintown</p><ul>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Zumba</b>18 h</a></li>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Mobilité/Étirements</b>19 h</a></li>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Jazz Funk</b>20 h</a></li>
+        </ul></div>
+        <div class="day"><h3>Vendredi</h3><p>Saint-Laurent</p><ul>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Mobilité/Étirements</b>12 h</a></li>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Zumba</b>19 h 15</a></li>
+          <li class="soon" data-until="2027-01-22">Les cours du vendredi commencent le 22 janvier</li>
+        </ul></div>
+        <div class="day"><h3>Dimanche</h3><p>Griffintown</p><ul>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Zumba</b>11 h</a></li>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Mobilité/Étirements</b>12 h</a></li>
+          <li><a class="slot" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener"><b>Ballet Fitness</b>13 h</a></li>
+        </ul></div>
+      </div>
+
+      <div class="live">
+        <div class="head">
+          <h2>Réservez en trois étapes</h2>
+        </div>
+        <ol class="three">
+          <li><b>1</b><span>Trouvez votre cours dans le calendrier et touchez <strong>Register</strong>.</span></li>
+          <li><b>2</b><span>Connectez-vous ou créez votre compte gratuit. Ça prend une minute.</span></li>
+          <li><b>3</b><span>Payez par carte ou utilisez votre forfait.</span></li>
+        </ol>
+        <div class="widget">
+          <iframe src="https://app.ubindi.com/Manoella.Cavalcanti/embed" name="UbindiFrame" title="Horaire des cours et réservation" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="center"><a class="btn btn-ghost" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Ouvrir le calendrier en plein écran</a></div>
       </div>
     </div>
   </section>
 
-  <section id="contact" class="section contact on-dark">
-    <div class="wrap contact-row">
-      <div class="contact-text">
-        <h2>Des questions? Ça me fera plaisir de vous aider.</h2>
-        <p>Écrivez-moi à <strong>contact@manoellacavalcanti.com</strong> ou trouvez-moi sur Instagram <strong>@manoc</strong></p>
+  <section id="prices" class="section">
+    <div class="wrap">
+      <div class="head">
+        <h2>Plus vous dansez, moins vous payez</h2>
+        <p>Combinez tous les cours de 50 minutes, dans les deux studios.</p>
       </div>
-      <div class="contact-actions">
-        <a class="btn btn-ghost" href="https://www.instagram.com/manoc/">Instagram @manoc</a>
+      <div class="cards">
+        <div class="card"><h3>1 cours</h3><p class="price">25 $</p><p class="save">À l’unité</p><p class="small">Valide 1 mois</p><a class="btn btn-line" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Réserver 1 cours</a></div>
+        <div class="card"><h3>4 cours</h3><p class="price">92 $</p><p class="save">23 $ par cours</p><p class="small">Valide 1 mois</p><a class="btn btn-line" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Acheter 4 cours</a></div>
+        <div class="card"><h3>8 cours</h3><!-- New Year price until January 10, then the regular price shows by itself --><div data-until="2027-01-11"><p class="price"><s><span class="sr-only">Prix courant : </span>165 $</s><span class="sr-only">Prix du Nouvel An : </span>123,75 $</p><p class="save">15,47 $ par cours<br>jusqu’au 10 janvier</p></div><div data-from="2027-01-11" hidden><p class="price">165 $</p><p class="save">20,62 $ par cours</p></div><p class="small">Valide 3 mois</p><a class="btn btn-line" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Acheter 8 cours</a></div>
+        <div class="card"><h3>12 cours</h3><p class="price">219 $</p><p class="save">18,25 $ par cours</p><p class="small">Valide 3 mois</p><a class="btn btn-line" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Acheter 12 cours</a></div>
       </div>
+      <div class="notes">
+        <p>Pour acheter, ouvrez <strong>Packs</strong> sur la page de réservation. Au moment de réserver, connectez-vous avec le même compte : votre forfait s’applique automatiquement.</p>
+        <p>Les forfaits sont réservés à l’acheteur. Les ateliers et les cours privés ne sont pas inclus.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="wrap">
+      <div class="head">
+        <h2>Bonjour, je suis Manoella!</h2>
+        <p>Mes cours s’adressent autant aux danseurs qu’aux non-danseurs. Que vous vouliez transpirer, vous étirer, perfectionner votre technique ou simplement bouger en musique, vous vous sentirez les bienvenus.</p>
+      </div>
+      <div class="trio">
+        <ul class="creds">
+          <li><b>Plus de 15 ans</b>d’enseignement de la danse</li>
+          <li><b>Ballet</b>Professeure certifiée CDTA et PBT</li>
+        </ul>
+        <img src="images/manoella.webp" alt="Portrait de Manoella Cavalcanti" width="800" height="1000" loading="lazy">
+        <ul class="creds">
+          <li><b>3 pays</b>Brésil, Émirats arabes unis et Canada</li>
+          <li><b>Mise en forme</b>Instructrice Zumba, CIRCL Mobility et Ballet Fitness</li>
+        </ul>
+      </div>
+      <a class="btn btn-lime portfolio" href="https://manoellacavalcanti.com" target="_blank" rel="noopener">Voir mon portfolio</a>
+    </div>
+  </section>
+
+  <section id="studios" class="section">
+    <div class="wrap">
+      <div class="head"><h2>2 emplacements à Montréal</h2></div>
+      <div class="two">
+        <div class="studio"><h3>Griffintown</h3><address>Belle Forme Brésil<br>660 Rue Bridge</address><p>Mardi, mercredi et dimanche</p><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Belle+Forme+Br%C3%A9sil%2C+660+Rue+Bridge%2C+Montreal" target="_blank" rel="noopener">Itinéraire<span class="sr-only"> vers Griffintown</span></a></div>
+        <div class="studio"><h3>Saint-Laurent</h3><address>Beforme Pilates Studio<br>819 Décarie</address><p>Vendredi</p><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Beforme+Pilates+Studio%2C+819+D%C3%A9carie%2C+Montreal" target="_blank" rel="noopener">Itinéraire<span class="sr-only"> vers Saint-Laurent</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section faq">
+    <div class="wrap">
+      <div class="head"><h2>Bon à savoir</h2></div>
+      <div class="two">
+        <div>
+          <details><summary>Je n’ai jamais dansé. Puis-je venir?</summary><p>Oui! Tous les cours sont ouverts à tous les niveaux. Zumba, Ballet Fitness et Mobilité/Étirements sont parfaits pour commencer.</p></details>
+          <details><summary>Quoi porter?</summary><p>Des vêtements confortables qui vous permettent de bouger librement. Chaque cours ci-dessus indique les chaussures ou les chaussettes recommandées.</p></details>
+          <details><summary>Puis-je annuler?</summary><p>Oui, jusqu’à 24 heures avant le début de votre cours. Les annulations faites moins de 24 heures avant le cours pourraient ne pas donner droit à un remboursement ou à un crédit. Besoin d’aide pour annuler? Écrivez-moi.</p></details>
+        </div>
+        <div>
+          <details><summary>Ai-je besoin d’un compte?</summary><p>Oui. Créer un compte gratuit prend une minute et vous permet de réserver vos cours et d’utiliser vos forfaits.</p></details>
+          <details><summary>J’ai acheté un forfait. Comment réserver?</summary><p>Choisissez votre cours sur la page de réservation et connectez-vous avec le compte utilisé pour acheter votre forfait. Il s’applique automatiquement, sans carte.</p></details>
+          <details><summary>Mon forfait n’apparaît pas. Que faire?</summary><p>Vérifiez que vous êtes connecté·e avec le compte utilisé pour l’acheter. Toujours rien? Écrivez-moi et je vous inscris.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="wrap">
+      <div class="head">
+        <h2>On se voit au studio?</h2>
+        <p>Réservez votre place ou posez-moi vos questions. Ça me fera plaisir de vous aider.</p>
+      </div>
+      <div class="pair">
+        <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Réserver un cours</a>
+        <a class="btn btn-line" href="https://www.instagram.com/manoc/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      <p class="mail"><a href="mailto:contact@manoellacavalcanti.com">contact@manoellacavalcanti.com</a></p>
+      <img src="images/pose-floor.webp" alt="Manoella cambrée près du sol, regardant l’objectif la tête en bas" width="673" height="798" loading="lazy">
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer">MOVE DANSE TRAIN avec Manoella Cavalcanti</footer>
+<footer class="foot">
+  <p class="logo"><span>MOVE</span><span>DANSE</span><span>TRAIN</span></p>
+  <p>avec Manoella Cavalcanti</p>
+  <div class="social">
+    <a href="https://www.instagram.com/manoc/" target="_blank" rel="noopener" aria-label="Instagram @manoc"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"/></svg></a>
+    <a href="https://www.facebook.com/p/Manoella-Cavalcanti-100066527471865/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M13.6 22v-8.2h2.8l.5-3.4h-3.3V8.3c0-1 .4-1.8 1.9-1.8H17V3.6c-.4-.1-1.300-.2-2.300-.2-2.700 0-4.500 1.600-4.500 4.500v2.500H7.200v3.400h3V22z"/></svg></a>
+    <a href="https://www.youtube.com/@mmanoellaacgs" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M5 5h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3zm5 3.700v6.600l5.600-3.300z"/></svg></a>
+  </div>
+</footer>
+
+<!-- Phones only: booking buttons that stay at the bottom of the screen -->
+<div class="bar">
+  <a class="btn btn-line" href="#prices">Voir les tarifs</a>
+  <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Réserver un cours</a>
+</div>
 
 </body>
 </html>
