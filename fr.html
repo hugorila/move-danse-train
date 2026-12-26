@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script src="slides.js" defer></script>
 </head>
 <body>
 
@@ -29,22 +30,86 @@
 
 <main id="top">
 
-  <section class="wrap hero">
-    <img class="photo photo-hero hero-photo" src="images/hero.jpg" alt="Manoella prenant la pose dans un studio de danse, avec les logos MOVE DANSE TRAIN, Ballet Fitness et Zumba" width="1200" height="800">
-    <div class="hero-text">
-      <h1>Cours de danse et de mise en forme à Montréal</h1>
-      <p class="lead">Zumba, Ballet Fitness, Jazz Funk, Mobilité/Étirements et Technique de danse. Cours de 50 minutes pour tous les niveaux, à Griffintown et à Saint-Laurent.</p>
-      <p class="hero-offer">Nouveau ou nouvelle? Essayez 3 cours pour 33 $.</p>
-      <div class="btn-row">
-        <a class="btn btn-griff" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Réserver un cours</a>
-        <a class="btn btn-outline" href="#prices">Acheter un forfait</a>
+  <!-- New Year 2027 hero: ends January 10, then put the regular hero back -->
+  <section class="ny-hero">
+    <div class="ny-hero-row">
+      <!-- Hero photos: they change on their own, or with the arrows. Timing is in slides.js. -->
+      <div class="hero-slides ny-hero-photo">
+        <img class="slide is-on" src="images/hero.jpg" alt="Manoella prenant la pose dans un studio de danse, avec les logos MOVE DANSE TRAIN, Ballet Fitness et Zumba" width="1200" height="800">
+        <img class="slide" src="images/hero-class.jpg" alt="Manoella souriante pendant un cours, un bras levé, avec des élèves dans le miroir" width="1200" height="800">
+        <img class="slide" src="images/hero-red-coat.jpg" alt="Manoella en manteau rouge, penchée vers l’arrière sur une main, un bras dans les airs" width="1200" height="800">
+        <img class="slide" src="images/hero-mobility.jpg" alt="Manoella dans un étirement profond des hanches, au sol du studio" width="1200" height="800">
+        <img class="slide" src="images/hero-stretch-class.jpg" alt="Manoella et des élèves en étirement latéral, dans le miroir du studio" width="1200" height="800">
+        <img class="slide" src="images/hero-mat-stretch.jpg" alt="Manoella à genoux sur un tapis, en étirement latéral" width="1200" height="800">
+        <img class="slide" src="images/hero-dance-class.jpg" alt="Manoella et une élève qui dansent devant le miroir du studio" width="1200" height="800">
+        <img class="slide" src="images/hero-floor-pose.jpg" alt="Manoella cambrée près du sol, regardant l’objectif la tête en bas" width="1200" height="800">
+        <button class="slides-arrow slides-prev" type="button" aria-label="Photo précédente" title="Photo précédente"></button>
+        <button class="slides-arrow slides-next" type="button" aria-label="Photo suivante" title="Photo suivante"></button>
+        <input class="slides-pause" type="checkbox" aria-label="Mettre les photos en pause" title="Mettre les photos en pause">
       </div>
-      <ul class="chips">
-        <li>50 minutes</li>
-        <li>Tous les niveaux</li>
-        <li>Griffintown</li>
-        <li>Saint-Laurent</li>
-      </ul>
+      <div class="ny-hero-text">
+        <h1>Nouvelle année, nouveaux&nbsp;pas</h1>
+        <p class="lead">Essayez quelque chose de nouveau en 2027. 8 cours à Griffintown ou à Saint-Laurent, pour tous les niveaux.</p>
+        <div>
+          <p class="ny-price"><span class="sr-only">Prix du Nouvel An : </span>123,75 $</p>
+          <p><strong>8 cours</strong>, <s><span class="sr-only">Prix courant : </span>165 $</s><br><strong>15,47 $ par cours</strong> au lieu de 20,62 $</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Obtenir mes 8 cours</a>
+          <a class="btn btn-line" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Réserver un cours</a>
+        </div>
+        <p class="ny-hero-note">Offre valide jusqu’au 10 janvier. En janvier, vous pouvez aussi <a href="#friend">amener un·e ami·e gratuitement</a>.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="prices" class="section section-wash">
+    <div class="wrap stack">
+      <div>
+        <h2>Tarifs et forfaits</h2>
+        <p class="lead">Achetez un cours à l’unité ou économisez avec un forfait. Jusqu’au 10 janvier, le forfait 8 cours est à 25 % de rabais.</p>
+      </div>
+      <div class="price-board">
+        <div class="price-list">
+          <div class="price-row price-row-intro">
+            <div class="price-row-name">Offre découverte : 3 cours <span class="price-row-tag">Nouveaux clients</span><small>11 $ par cours · valide 1 mois · une fois par personne</small></div>
+            <span class="price-row-fill" aria-hidden="true"></span>
+            <div class="price-row-amount">33 $</div>
+          </div>
+          <div class="price-row">
+            <div class="price-row-name">À l’unité : 1 cours<small>Valide 1 mois</small></div>
+            <span class="price-row-fill" aria-hidden="true"></span>
+            <div class="price-row-amount">25 $</div>
+          </div>
+          <div class="price-row">
+            <div class="price-row-name">4 cours<small>23 $ par cours · valide 1 mois</small></div>
+            <span class="price-row-fill" aria-hidden="true"></span>
+            <div class="price-row-amount">92 $</div>
+          </div>
+          <div class="price-row price-row-pick">
+            <div class="price-row-name">8 cours <span class="price-row-tag-ny">Choix du Nouvel An</span><small>15,47 $ par cours · valide 3 mois</small></div>
+            <span class="price-row-fill" aria-hidden="true"></span>
+            <div class="price-row-amount"><s><span class="sr-only">Prix courant : </span>165 $</s> <span class="sr-only">Prix du Nouvel An : </span>123,75 $</div>
+          </div>
+          <div class="price-row">
+            <div class="price-row-name">12 cours <small>18,25 $ par cours · valide 3 mois</small></div>
+            <span class="price-row-fill" aria-hidden="true"></span>
+            <div class="price-row-amount">219 $</div>
+          </div>
+        </div>
+        <div class="price-info">
+          <h3>Bon à savoir</h3>
+          <ul>
+            <li>Utilisez votre forfait pour tous les cours de 50 minutes, dans les deux studios.</li>
+            <li>Les ateliers et les cours privés ne sont pas inclus.</li>
+            <li>Les forfaits sont réservés à l’acheteur.</li>
+            <li>Au moment de réserver, connectez-vous avec le compte utilisé pour acheter votre forfait. Il s’applique automatiquement.</li>
+          </ul>
+          <a class="btn btn-griff btn-block" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Acheter un forfait</a>
+          <p class="price-info-note">Notre page de réservation s’ouvre dans un nouvel onglet. Votre forfait n’apparaît pas? Écrivez-moi et je vous inscris.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -65,15 +130,15 @@
           <h3>La semaine en un coup d’œil</h3>
           <div class="glance-day">
             <div class="glance-head">Mardi<span class="pill pill-griff">Griffintown</span></div>
-            <ul><li><span>18 h</span>Mobilité/Étirements</li><li><span>19 h</span>Ballet Fitness</li><li><span>20 h</span>Jazz Funk</li></ul>
+            <ul><li><span>18 h</span>Mobilité/Étirements</li><li><span>19 h</span>Ballet Fitness</li><li><span>20 h</span>Technique de danse</li></ul>
           </div>
           <div class="glance-day">
             <div class="glance-head">Mercredi<span class="pill pill-griff">Griffintown</span></div>
-            <ul><li><span>18 h</span>Zumba</li><li><span>19 h</span>Mobilité/Étirements</li><li><span>20 h</span>Technique de danse</li></ul>
+            <ul><li><span>18 h</span>Zumba</li><li><span>19 h</span>Mobilité/Étirements</li><li><span>20 h</span>Jazz Funk</li></ul>
           </div>
           <div class="glance-day">
             <div class="glance-head">Vendredi<span class="pill pill-stl">Saint-Laurent</span></div>
-            <ul><li><span>11 h</span>Mobilité/Étirements</li><li><span>19 h 15</span>Zumba</li></ul>
+            <ul><li><span>12 h</span>Mobilité/Étirements</li><li><span>19 h 15</span>Zumba</li></ul>
           </div>
           <div class="glance-day">
             <div class="glance-head">Dimanche<span class="pill pill-griff">Griffintown</span></div>
@@ -110,7 +175,7 @@
           <span class="tag-label">Offre découverte</span>
           <h2>Vos 3 premiers cours pour 33 $</h2>
           <p class="lead">Pas certain·e du cours qui vous convient? Essayez-en trois différents. C’est 11 $ par cours, aucune expérience requise.</p>
-          <p class="offer-terms">Valide 4 semaines à partir de l’achat. Pour les nouveaux clients seulement, une fois par personne.</p>
+          <p class="offer-terms">Valide 1 mois à partir de l’achat. Pour les nouveaux clients seulement, une fois par personne.</p>
         </div>
         <div class="offer-side">
           <div class="offer-price">33 $</div>
@@ -120,51 +185,21 @@
     </div>
   </section>
 
-  <section id="prices" class="section section-wash">
-    <div class="wrap stack">
-      <div>
-        <h2>Tarifs et forfaits</h2>
-        <p class="lead">Achetez un cours à l’unité ou économisez avec un forfait. Plus vous venez, moins vous payez par cours.</p>
+  <!-- Bring a friend offer: ends January 31, then delete this section -->
+  <section id="friend" class="section section-friend">
+    <div class="wrap about">
+      <div class="about-text">
+        <h2>Amenez un·e ami·e gratuitement</h2>
+        <p class="lead">Un premier cours, c’est plus facile avec quelqu’un qu’on connaît. En janvier, amenez les ami·e·s qui n’ont jamais suivi mes cours : chaque ami·e invité·e a droit à un cours gratuit.</p>
       </div>
-      <div class="price-board">
-        <div class="price-list">
-          <div class="price-row price-row-intro">
-            <div class="price-row-name">Offre découverte : 3 cours <span class="price-row-tag">Nouveaux clients</span><small>11 $ par cours · valide 1 mois · une fois par personne</small></div>
-            <span class="price-row-fill" aria-hidden="true"></span>
-            <div class="price-row-amount">33 $</div>
-          </div>
-          <div class="price-row">
-            <div class="price-row-name">À l’unité : 1 cours<small>Valide 1 mois</small></div>
-            <span class="price-row-fill" aria-hidden="true"></span>
-            <div class="price-row-amount">25 $</div>
-          </div>
-          <div class="price-row">
-            <div class="price-row-name">4 cours<small>23 $ par cours · valide 1 mois</small></div>
-            <span class="price-row-fill" aria-hidden="true"></span>
-            <div class="price-row-amount">92 $</div>
-          </div>
-          <div class="price-row">
-            <div class="price-row-name">8 cours<small>20,62 $ par cours · valide 3 mois</small></div>
-            <span class="price-row-fill" aria-hidden="true"></span>
-            <div class="price-row-amount">165 $</div>
-          </div>
-          <div class="price-row">
-            <div class="price-row-name">12 cours <span class="price-row-tag">Meilleur prix</span><small>18,25 $ par cours · valide 3 mois</small></div>
-            <span class="price-row-fill" aria-hidden="true"></span>
-            <div class="price-row-amount">219 $</div>
-          </div>
-        </div>
-        <div class="price-info">
-          <h3>Bon à savoir</h3>
-          <ul>
-            <li>Utilisez votre forfait pour tous les cours de 50 minutes, dans les deux studios.</li>
-            <li>Les ateliers et les cours privés ne sont pas inclus.</li>
-            <li>Les forfaits sont réservés à l’acheteur.</li>
-            <li>Au moment de réserver, connectez-vous avec le compte utilisé pour acheter votre forfait. Il s’applique automatiquement.</li>
-          </ul>
-          <a class="btn btn-griff btn-block" href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">Acheter un forfait</a>
-          <p class="price-info-note">Notre page de réservation s’ouvre dans un nouvel onglet. Votre forfait n’apparaît pas? Écrivez-moi et je vous inscris.</p>
-        </div>
+      <div class="path">
+        <ol class="steps">
+          <li>Votre ami·e <a href="https://app.ubindi.com/Manoella.Cavalcanti" target="_blank" rel="noopener">crée un compte gratuit</a>.</li>
+          <li>Avant le cours, il ou elle m’écrit avec son nom, le vôtre et le cours choisi.</li>
+          <li>Je réserve sa place gratuite.</li>
+        </ol>
+        <a class="btn btn-griff" href="mailto:contact@manoellacavalcanti.com?subject=Cours%20gratuit%20de%20janvier%20avec%20un%C2%B7e%20ami%C2%B7e&amp;body=Bonjour%20Manoella%2C%0D%0A%0D%0AJ%E2%80%99aimerais%20venir%20%C3%A0%20un%20cours%20gratuit%20avec%20un%C2%B7e%20ami%C2%B7e%20en%20janvier.%0D%0A%0D%0AMon%20nom%20%3A%0D%0ACourriel%20utilis%C3%A9%20pour%20mon%20compte%20%3A%0D%0APersonne%20qui%20m%E2%80%99invite%20%3A%0D%0ACours%20et%20date%20%3A%0D%0A%0D%0AJ%E2%80%99ai%20d%C3%A9j%C3%A0%20cr%C3%A9%C3%A9%20mon%20compte%20sur%20la%20page%20de%20r%C3%A9servation.%0D%0A">M’écrire pour participer</a>
+        <p class="small">Votre ami·e envoie ce courriel à contact@manoellacavalcanti.com.</p>
       </div>
     </div>
   </section>

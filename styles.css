@@ -191,33 +191,6 @@ img.photo-hero { min-width: 0; min-height: 0; height: auto; align-self: center; 
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
-/* Black Friday offer (remove after the sale) */
-.offer-bf { background: var(--ink); }
-.offer-bf .tag-label, .offer-bf .offer-price { color: var(--yellow); }
-.offer-was { font-family: var(--display); font-weight: 700; font-size: 26px; color: #CDBBD6; text-decoration: line-through; }
-
-
-/* Scrolling banner */
-.banner-marquee { padding: 0; overflow: hidden; background: var(--ink); }
-.marquee { display: block; padding: 11px 0; color: var(--yellow); text-decoration: none; }
-.marquee:hover { color: var(--yellow); }
-.marquee-track { display: flex; width: max-content; animation: marquee 30s linear infinite; }
-.marquee-group { display: flex; flex-shrink: 0; min-width: 100vw; justify-content: space-around; }
-.marquee-group span { white-space: nowrap; padding: 0 20px; }
-.marquee-group span::after { content: "✦"; margin-left: 40px; }
-.marquee:hover .marquee-track { animation-play-state: paused; }
-@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
-
-/* Black Friday price card (remove after the sale) */
-.price-bf { position: relative; background: var(--ink); color: var(--white); border: 2px solid var(--yellow); }
-.price-bf .price-kind { color: var(--yellow); letter-spacing: 0.08em; text-transform: uppercase; }
-.price-bf .price-amount { color: var(--yellow); }
-.price-bf .price-per { color: var(--white); }
-.price-bf .price-valid { color: #CDBBD6; }
-.price-was { font-size: 18px; font-weight: 700; color: #CDBBD6; text-decoration: line-through; }
-.price-tag { position: absolute; top: -14px; right: 16px; background: var(--yellow); color: var(--ink); font-family: var(--display); font-weight: 800; font-size: 15px; padding: 5px 12px; border-radius: 999px; transform: rotate(4deg); }
-
 /* Booking section: live Ubindi schedule */
 .book { position: relative; overflow: hidden; background: var(--plum); color: var(--white); }
 .book::before, .book::after { content: ""; position: absolute; border-radius: 50%; pointer-events: none; }
@@ -262,6 +235,7 @@ img.photo-hero { min-width: 0; min-height: 0; height: auto; align-self: center; 
 .price-row-amount { font-family: var(--display); font-weight: 800; font-size: 32px; line-height: 1; white-space: nowrap; }
 .price-row-intro .price-row-amount { color: var(--purple); }
 .price-row-tag { display: inline-block; vertical-align: middle; margin-left: 6px; background: var(--yellow); color: var(--ink); font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
+.price-row-tag-ny { display: inline-block; vertical-align: middle; margin-left: 6px; background: var(--pink); color: var(--white); font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
 .price-info { background: var(--plum); color: var(--white); border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 18px; }
 .price-info h3 { font-family: var(--display); font-size: 22px; }
 .price-info ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; color: var(--plum-soft); font-size: 15px; }
@@ -269,3 +243,68 @@ img.photo-hero { min-width: 0; min-height: 0; height: auto; align-self: center; 
 .price-info .btn-griff:hover { background: var(--white); color: var(--plum); }
 .price-info-note { font-size: 13px; color: #CDBBD6; }
 @media (max-width: 860px) { .price-board { grid-template-columns: 1fr; } .price-list { padding: 4px 20px; } .price-row-amount { font-size: 26px; } }
+
+/* Hero photos: they fade into each other. Timing and arrows are in slides.js.
+   To swap a photo, change its src in index.html and fr.html. */
+.hero-slides { position: relative; overflow: hidden; isolation: isolate; }
+.hero-slides img { width: 100%; height: 100%; object-fit: cover; }
+/* The new photo fades in on top; the old one stays underneath until the fade is done */
+.hero-slides .slide { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: opacity 0s 1.2s, visibility 0s 1.2s; }
+.hero-slides .slide:first-child { position: relative; }
+.hero-slides .slide.is-on { z-index: 1; opacity: 1; visibility: visible; transition: opacity 1.2s; }
+.hero-slides-round { border-radius: 24px; aspect-ratio: 3 / 2; }
+/* Previous and next arrows */
+.slides-arrow { position: absolute; z-index: 2; top: 50%; width: 44px; height: 44px; margin: -22px 0 0; padding: 0; border: 2px solid rgba(255, 255, 255, 0.7); border-radius: 50%; cursor: pointer; background: rgba(28, 19, 32, 0.6) center / 22px no-repeat; }
+.slides-prev { left: 14px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 5l-7 7 7 7'/%3E%3C/svg%3E"); }
+.slides-next { right: 14px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7'/%3E%3C/svg%3E"); }
+.slides-arrow:hover { background-color: var(--purple); }
+.slides-arrow:focus-visible { outline: 3px solid var(--white); outline-offset: 2px; }
+/* Small pause button in the corner of the photos */
+.slides-pause { appearance: none; -webkit-appearance: none; position: absolute; z-index: 2; right: 14px; bottom: 14px; width: 40px; height: 40px; margin: 0; border: 2px solid rgba(255, 255, 255, 0.7); border-radius: 50%; cursor: pointer; background: rgba(28, 19, 32, 0.6) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M7 5h3.5v14H7zM13.5 5H17v14h-3.5z'/%3E%3C/svg%3E") center / 20px no-repeat; }
+.slides-pause:checked { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M8 5l11 7-11 7z'/%3E%3C/svg%3E"); }
+.slides-pause:hover { background-color: var(--purple); }
+.slides-pause:focus-visible { outline: 3px solid var(--white); outline-offset: 2px; }
+/* Visitors who turned off animations on their device change the photos with the arrows only */
+@media (prefers-reduced-motion: reduce) { .hero-slides .slide, .hero-slides .slide.is-on { transition: none; } .slides-pause { display: none; } }
+
+/* New Year 2027 offers: hero and bring a friend. Safe to delete from here down once both offers are over. */
+.ny-hero { background: var(--yellow); }
+.ny-hero-row { display: grid; grid-template-columns: 1.38fr 1fr; max-width: 1600px; margin: 0 auto; }
+.ny-hero-photo { width: 100%; height: 100%; aspect-ratio: 3 / 2; }
+.ny-hero-text { padding: 44px 40px; display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+.ny-hero h1 { font-size: clamp(44px, 5vw, 72px); }
+.ny-hero .lead { color: var(--ink); font-size: 19px; }
+.ny-price { font-family: var(--display); font-weight: 800; font-size: 54px; line-height: 1; margin-bottom: 10px; }
+.ny-hero a:not(.btn) { color: var(--ink); }
+.ny-hero .btn { background: var(--ink); color: var(--white); border-color: var(--ink); }
+.ny-hero .btn:hover { background: var(--purple); border-color: var(--purple); }
+.ny-hero .btn-line { background: transparent; color: var(--ink); }
+.ny-hero .btn-line:hover { color: var(--white); }
+.ny-hero .lead, .ny-hero-note { text-wrap: balance; }
+.hero-friend a { color: var(--purple); font-weight: 700; }
+.section-friend { padding-top: 0; }
+.section-friend .about-text { align-items: flex-start; }
+.price-row-pick .price-row-amount { color: var(--purple); }
+.price-row-amount s { font-size: 18px; font-weight: 700; color: var(--muted); margin-right: 4px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 1440px) {
+  .ny-hero-text { padding: 32px 32px; gap: 16px; }
+  .ny-hero h1 { font-size: 54px; }
+  .ny-hero .btn { padding: 13px 20px; }
+}
+@media (max-width: 1240px) {
+  .ny-hero-row { grid-template-columns: 1fr; }
+  .ny-hero-photo { height: auto; aspect-ratio: 2 / 1; }
+  .ny-hero-photo img { object-position: top; }
+  .ny-hero-text { width: 100%; max-width: 760px; margin: 0 auto; }
+}
+@media (max-width: 760px) {
+  .ny-hero-photo { aspect-ratio: 3 / 2; }
+  .ny-hero-text { padding: 36px 24px 44px; }
+  .ny-hero h1 { font-size: clamp(36px, 11.5vw, 54px); }
+  .ny-price { font-size: 48px; }
+}
+@media (max-width: 600px) {
+  .price-row-pick .price-row-amount { text-align: right; }
+  .price-row-pick .price-row-amount s { display: block; margin: 0 0 6px; font-size: 16px; }
+}
