@@ -170,6 +170,8 @@ html:not(.js) .slides-btn { display: none; }
 .card { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 32px 20px 20px; border: 2px solid var(--line); border-radius: 28px; text-align: center; }
 .card .price { font-size: clamp(46px, 4.6vw, 62px); line-height: 1; margin-block: 6px; }
 .card .price s { display: block; font-size: 20px; font-weight: 800; letter-spacing: 0; text-decoration-thickness: 2px; line-height: 1.1; color: var(--body); }
+/* New Year price in the same red as the offer; [data-until] hides itself, so the regular price stays black */
+.card [data-until] .price { color: var(--red); }
 .card .save { font-weight: 700; color: var(--purple); }
 .card .small { font-size: 15px; color: var(--body); }
 .card .btn { width: 100%; margin-top: auto; }
