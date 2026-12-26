@@ -282,8 +282,15 @@ img.photo-hero { min-width: 0; min-height: 0; height: auto; align-self: center; 
 .ny-hero .btn-line:hover { color: var(--white); }
 .ny-hero .lead, .ny-hero-note { text-wrap: balance; }
 .hero-friend a { color: var(--purple); font-weight: 700; }
-.section-friend { padding-top: 0; }
+.section-friend { padding-top: 48px; padding-bottom: 48px; }
 .section-friend .about-text { align-items: flex-start; }
+/* On wide screens, use the hero's columns so the steps box is centred under the yellow panel */
+@media (min-width: 1241px) {
+  .section-friend { container-type: inline-size; }
+  .section-friend .about { display: grid; grid-template-columns: 1.38fr 1fr; gap: 0; max-width: 1600px; padding: 0; }
+  .section-friend .about-text { padding-right: 48px; margin-left: calc((min(100cqw, 1600px) - 1120px) / 2 + 24px); }
+  .section-friend .path { width: calc(100% - 64px); max-width: 500px; justify-self: center; }
+}
 .price-row-pick .price-row-amount { color: var(--purple); }
 .price-row-amount s { font-size: 18px; font-weight: 700; color: var(--muted); margin-right: 4px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
